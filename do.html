@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1> To-Do List</h1>
+
+    <div class="input-section">
+      <input type="text" id="taskInput" placeholder="Add a new task...">
+      <button id="addBtn">Add</button>
+    </div>
+
+    <button id="clearAll">Clear All</button>
+
+    <div class="progress-container">
+      <div id="progressBar"></div>
+    </div>
+
+    <p id="message"></p>
+    <p id="completedCount">👍😁👍Completed: 0</p>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <audio id="completeSound">
+    <source src="clang_and_wobble.ogg">
+  </audio>
+
+  <script src="node.js"></script>
+</body>
+</html>
